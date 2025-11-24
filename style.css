@@ -1,0 +1,41 @@
+  body {
+    font-family: "Comic Sans MS", sans-serif;
+    background: #f6f8ff;
+    text-align: center;
+    padding: 20px;
+  }
+  .game {
+    background: white;
+    border-radius: 20px;
+    box-shadow: 0 0 20px rgba(0,0,0,0.1);
+    display: inline-block;
+    padding: 20px 40px;
+  }
+  img {
+    width: 200px;
+    height: 200px;
+    object-fit: cover;
+    border-radius: 15px;
+    margin-bottom: 15px;
+  }
+  button {
+    display: block;
+    margin: 10px auto;
+    padding: 10px 20px;
+    font-size: 18px;
+    border: none;
+    border-radius: 12px;
+    background: #4a90e2;
+    color: white;
+    cursor: pointer;
+  }
+  button:hover { background: #357ABD; }
+  #timer {
+    font-size: 20px;
+    margin-bottom: 10px;
+    color: #ff5722;
+  }
+  #score {
+    font-size: 22px;
+    margin-top: 10px;
+  }
